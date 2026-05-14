@@ -1,0 +1,15 @@
+# 虛擬環境
+.venv/
+__pycache__/
+
+# 模型權重 (非常大，不要傳 GitHub)
+qwen25vl-cord-lora/
+qwen25vl-cord-merged/
+checkpoint-*/
+
+# 訓練日誌與快取
+wandb/
+.cache/
+
+# 資料集 (如果有的話)
+data/
